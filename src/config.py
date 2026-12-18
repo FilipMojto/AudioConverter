@@ -1,4 +1,4 @@
 from pathlib import Path
 
 
-AUDIOCON_DIR = Path("C:\\Users\\fmojt\\Documents")
+AUDIOCON_DIR = Path.home() / "Documents"

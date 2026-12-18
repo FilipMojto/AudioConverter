@@ -8,10 +8,15 @@ version = "0.1.0"
 description = "Convert video files to MP3"
 readme = "README.md"
 requires-python = ">=3.9"
-dependencies = ["imageio-ffmpeg>=0.6.0", "moviepy>=2.2.1"]
+dependencies = [
+    "imageio-ffmpeg>=0.6.0",
+    "moviepy>=2.2.1",
+    "mutagen>=1.48.1",
+]
 
 [project.scripts]
-mp3 = "src.mp3:main"
+audiocon = "src.scripts.audiocon:main"
+mp3 = "src.scripts.mp3:main"
 
-[tool.setuptools]
-packages = ["src"]
+[tool.setuptools.packages.find]
+include = ["src*"]
