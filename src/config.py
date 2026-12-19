@@ -1,4 +1,7 @@
 from pathlib import Path
 
 
-AUDIOCON_DIR = Path.home() / "Documents"
+AUDIOUTILS_DIR = Path.home() / "AudioUtils"
+
+AUDIOCON_DIR = AUDIOUTILS_DIR / "audiocon"
+MP3_INPUT_DIR = AUDIOUTILS_DIR / "mp3_input"
